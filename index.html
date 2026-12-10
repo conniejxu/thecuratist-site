@@ -1,27 +1,81 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon.png">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Collectivist</title>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Collectivist: partner scorecards for Shopify Collective</title>
 <meta name="description" content="Partner scorecards, returns, and applications for stores selling through Shopify Collective.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="icon" href="/icon.png"><link rel="apple-touch-icon" href="/icon.png">
+<meta property="og:title" content="The Collectivist: partner scorecards for Shopify Collective"><meta property="og:description" content="Partner scorecards, returns, and applications for stores selling through Shopify Collective."><meta property="og:image" content="https://thecollectivist.app/icon.png"><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-html,body{margin:0;background:#f8f4ee;color:#2b2622;font:16px/1.6 Montserrat,-apple-system,system-ui,sans-serif}
-main{max-width:640px;margin:0 auto;padding:18vh 22px 60px}
-h1{font:400 52px/1.05 Newsreader,serif;color:#1f3d3a;margin:0 0 14px}
-h1 em{font-style:italic}
-p{margin:0 0 12px;color:#5f564e}
-</style>
-</head>
+<style>:root{--bg:#F8F4EE;--ink:#2B2622;--muted:#5F564E;--serif:Newsreader,Georgia,serif;--sans:Montserrat,-apple-system,system-ui,sans-serif;--hw:400;--ls:-.01em;--btn:#1F3D3A;--btn-ink:#F8F4EE;--tint:#E2EAE6;--tint-ink:#1F3D3A;--accent-ink:#1F3D3A;--line:#E7DFD3;--card:#FFFFFF;--band:#F2ECE2;--stage:#E2EAE6;--bezel:#FFFFFF;--r:18px;--shadow:rgba(31,61,58,.10);--shadow2:rgba(31,61,58,.34)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw);margin:0;letter-spacing:var(--ls);text-wrap:balance}
+h1 em,h2 em,h3 em{font-style:italic}
+p{margin:0;text-wrap:pretty}
+.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font:var(--hw) 22px/1 var(--serif);letter-spacing:var(--ls)}
+.brand img{width:38px;height:38px;border-radius:9.5px;box-shadow:0 1px 5px var(--shadow)}
+.brand em{font-style:italic}
+.top nav{display:flex;align-items:center;gap:22px;font-size:14px}
+.top nav a{text-decoration:none;color:var(--muted)}.top nav a:hover{color:var(--ink)}
+.top nav a.get{color:var(--btn-ink);background:var(--btn);padding:9px 17px;border-radius:999px;font-weight:600;font-size:13.5px}
+.pill{display:inline-block;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:999px;background:var(--tint);color:var(--tint-ink);margin-bottom:20px}
+.hero{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding:44px 0 84px}
+.hero h1{font-size:clamp(42px,5.6vw,68px);line-height:1.04}
+.lead{font-size:18px;line-height:1.6;color:var(--muted);margin-top:20px;max-width:30em}
+.cta{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:30px}
+.badge{display:inline-block;border-radius:9px;line-height:0}.badge img{width:162px;height:54px}
+.soon{display:inline-block;padding:14px 24px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:600;font-size:14.5px}
+.note{font-size:13.5px;color:var(--muted);margin-top:16px}
+.phone{width:min(300px,74vw);margin:0 auto;border-radius:46px;padding:9px;background:var(--bezel);box-shadow:0 30px 60px -22px var(--shadow2),0 2px 6px var(--shadow)}
+.phone img{border-radius:38px;width:100%;height:auto;aspect-ratio:1320/2868;object-fit:cover;object-position:top}
+.stage{position:relative;padding:34px 0}.stage:before{content:"";position:absolute;inset:0 4%;border-radius:40px;background:var(--stage)}
+.stage .phone{position:relative}
+.band{background:var(--band);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec{padding-top:88px;padding-bottom:88px}
+.sechead{max-width:640px;margin:0 auto 12px;text-align:center}
+.sechead h2{font-size:clamp(32px,4vw,46px);line-height:1.08}.sechead p{color:var(--muted);margin-top:14px;font-size:17px}
+.rows{padding-top:36px;padding-bottom:36px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:56px 0}
+.row:nth-child(even) .txt{order:2}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:14px}
+.row h2{font-size:clamp(30px,3.6vw,42px);line-height:1.1}
+.row p.d{color:var(--muted);margin-top:16px;font-size:17px;max-width:27em}
+.row ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:11px}
+.row li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;line-height:1.45}
+.row li:before{content:"";flex:none;width:20px;height:20px;margin-top:1px;border-radius:50%;background:var(--tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.4l2.6 2.6L14 7.4' fill='none' stroke='%231F3D3A' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.cardx{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px 22px}
+.cardx h3{font-size:23px;line-height:1.15}.cardx p{color:var(--muted);font-size:14.5px;line-height:1.55;margin-top:10px}
+.close{text-align:center;padding-top:96px;padding-bottom:96px}
+.close img.ic{width:84px;height:84px;border-radius:21px;margin:0 auto 26px;box-shadow:0 8px 26px var(--shadow)}
+.close h2{font-size:clamp(34px,4.6vw,54px);line-height:1.06;max-width:15em;margin:0 auto}
+.close p{color:var(--muted);margin:16px auto 0;max-width:30em;font-size:17px}.close .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:13.5px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:14px 28px;flex-wrap:wrap}
+footer nav{display:flex;gap:20px;flex-wrap:wrap}footer a{color:var(--muted);text-underline-offset:3px}footer a:hover{color:var(--ink)}
+.fine{font-size:12.5px;color:var(--muted);text-align:center;max-width:44em;margin:0 auto;padding:0 24px 34px}
+@media(max-width:860px){
+.wrap{padding:0 22px}.top nav a:not(.get){display:none}
+.hero{grid-template-columns:1fr;gap:38px;padding:22px 0 60px}.hero h1{font-size:clamp(40px,11.4vw,54px)}.lead{font-size:17px}
+.sec{padding-top:60px;padding-bottom:60px}.row{grid-template-columns:1fr;gap:30px;padding:36px 0}.row .txt,.row:nth-child(even) .txt{order:0}
+.grid{grid-template-columns:1fr 1fr;gap:12px}.cardx{padding:20px 18px}.cardx h3{font-size:21px}
+.close{padding-top:68px;padding-bottom:68px}footer .wrap{flex-direction:column}
+}
+@media(max-width:420px){.grid{grid-template-columns:1fr}}
+h1,h2,h3,.brand{color:#1F3D3A}.phone{width:min(440px,88vw);border-radius:20px;padding:0;border:1px solid var(--line);overflow:hidden}.phone img{border-radius:0;aspect-ratio:auto}.stage{padding:26px 18px}.stage:before{inset:0}</style></head>
 <body>
-<main>
-<h1>The <em>Collectivist</em></h1>
-<p>Partner scorecards, returns, and brand applications for stores selling through Shopify Collective.</p>
-<p>Coming soon to the Shopify App Store.</p>
-<p style="font-size:14px"><a href="/privacy/" style="color:#1f3d3a">Privacy</a> · <a href="/terms/" style="color:#1f3d3a">Terms</a></p>
-</main>
-</body>
-</html>
+<div class="wrap"><header class="top"><a class="brand" href="/"><img src="/icon.png" alt="" width="38" height="38"><span>The <em>Collectivist</em></span></a><nav><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav></header>
+<section class="hero"><div><span class="pill">For stores on Shopify Collective</span><h1>Your partner brands, <em>in one place</em></h1><p class="lead">The Collectivist gives stores that sell through Shopify Collective a clear view of every partner, from scorecards and orders to returns and new brand applications.</p><div class="cta"><span class="soon">Coming soon to the Shopify App Store</span></div><p class="note">Questions? Write to <a href="mailto:hello@thecollectivist.app">hello@thecollectivist.app</a>.</p></div>
+<div class="stage"><div class="phone"><img src="/shots/scorecards.jpg" alt="Partner scorecards in The Collectivist" width="660" height="1434"></div></div></section></div>
+<div class="band"><div class="wrap rows"><div class="row"><div class="txt"><div class="eyebrow">Scorecards</div><h2>Know which partners <em>earn their spot</em></h2><p class="d">Every partner gets a grade from A to D, based on on-time shipping, cancellations, refunds, and margin against what you set in Collective.</p><ul><li><span>Sales and profit after costs for each partner</span></li><li><span>A flag when a partner costs more than it earns</span></li><li><span>Every order behind the grade</span></li></ul></div><div class="stage"><div class="phone"><img src="/shots/partners.jpg" alt="The partner list in The Collectivist" width="660" height="1434" loading="lazy"></div></div></div><div class="row"><div class="txt"><div class="eyebrow">Returns</div><h2>Returns and exchanges, <em>tracked to the refund</em></h2><p class="d">Log a return, ask the partner for their address, send the customer a prepaid label, and follow it all the way back.</p><ul><li><span>A status for every step of the return</span></li><li><span>Return fees and label costs on record</span></li><li><span>Exchanges handled in the same place</span></li></ul></div><div class="stage"><div class="phone"><img src="/shots/returns.jpg" alt="Returns and exchanges in The Collectivist" width="660" height="1434" loading="lazy"></div></div></div><div class="row"><div class="txt"><div class="eyebrow">Applications</div><h2>A page for brands <em>that want to join you</em></h2><p class="d">Share your partner page so brands can read your terms and apply. Review each one, then approve, hold, or decline.</p><ul><li><span>Your terms and what you look for, in your words</span></li><li><span>Applications gathered in one list</span></li><li><span>Approve, review, or decline in a tap</span></li></ul></div><div class="stage"><div class="phone"><img src="/shots/apply.jpg" alt="A partner apply page made with The Collectivist" width="660" height="1434" loading="lazy"></div></div></div></div></div>
+<div class="wrap sec"><div class="sechead"><h2>Built for <em>curated stores</em></h2><p>Made by a store that sells through Shopify Collective every day.</p></div><div class="grid"><div class="cardx"><h3>Profit, <em>not only sales</em></h3><p>Sales minus refunds, partner costs, their shipping charge, and return labels.</p></div><div class="cardx"><h3>Margin <em>checks</em></h3><p>See when a partner pays less than the margin you agreed to.</p></div><div class="cardx"><h3>Partner <em>details</em></h3><p>Tier, margin, contact, and return address for every brand.</p></div><div class="cardx"><h3>Fresh <em>orders</em></h3><p>Refresh partner orders whenever you want the latest numbers.</p></div></div></div>
+<div class="band"><div class="wrap close"><img class="ic" src="/icon.png" alt="The Collectivist app icon" width="84" height="84"><h2>See every partner <em>at a glance</em></h2><p>The Collectivist is on its way to the Shopify App Store.</p><div class="cta"><span class="soon">Coming soon to the Shopify App Store</span></div></div></div>
+<footer><div class="wrap"><nav><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="mailto:hello@thecollectivist.app">hello@thecollectivist.app</a><a href="https://thedevelopist.com">Made by The Developist</a></nav><span>© 2026 The Developist LLC</span></div></footer>
+<script>
+/* keep the last two words of every line of copy together, so no word is left alone */
+document.querySelectorAll('h1,h2,h3,p,li').forEach(function(el){var n=el.lastChild;while(n&&n.nodeType===1)n=n.lastChild;if(n&&n.nodeType===3){var t=n.nodeValue.replace(/\s+$/,'');var i=t.lastIndexOf(' ');if(i>0&&t.length-i<=14)n.nodeValue=t.slice(0,i)+'\u00a0'+t.slice(i+1)}});
+</script>
+</body></html>
